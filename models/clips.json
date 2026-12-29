@@ -1,0 +1,152 @@
+{
+ "idle": {
+  "duration": 2.0,
+  "loop": true,
+  "contact": null
+ },
+ "idle_hammer": {
+  "duration": 2.0,
+  "loop": true,
+  "contact": null
+ },
+ "run": {
+  "duration": 0.6,
+  "loop": true,
+  "contact": null
+ },
+ "attack_punch": {
+  "duration": 0.7333,
+  "loop": false,
+  "contact": 0.3
+ },
+ "attack_jab": {
+  "duration": 0.5667,
+  "loop": false,
+  "contact": 0.2
+ },
+ "attack_uppercut": {
+  "duration": 0.8667,
+  "loop": false,
+  "contact": 0.3333
+ },
+ "attack_kick": {
+  "duration": 0.9333,
+  "loop": false,
+  "contact": 0.3667
+ },
+ "attack_hammer": {
+  "duration": 1.1333,
+  "loop": false,
+  "contact": 0.4667
+ },
+ "attack_hammer_side": {
+  "duration": 1.0667,
+  "loop": false,
+  "contact": 0.4333
+ },
+ "attack_titan": {
+  "duration": 1.4,
+  "loop": false,
+  "contact": 0.6333
+ },
+ "attack_sword": {
+  "duration": 0.8667,
+  "loop": false,
+  "contact": 0.3333
+ },
+ "attack_sword_spin": {
+  "duration": 0.9333,
+  "loop": false,
+  "contact": 0.3333
+ },
+ "attack_dragon": {
+  "duration": 1.0333,
+  "loop": false,
+  "contact": 0.4
+ },
+ "attack_daggers": {
+  "duration": 0.8667,
+  "loop": false,
+  "contact": 0.2667
+ },
+ "hit_light": {
+  "duration": 0.4667,
+  "loop": false,
+  "contact": null
+ },
+ "hit_heavy": {
+  "duration": 0.8,
+  "loop": false,
+  "contact": null
+ },
+ "dodge": {
+  "duration": 0.6667,
+  "loop": false,
+  "contact": null
+ },
+ "block": {
+  "duration": 0.5667,
+  "loop": false,
+  "contact": null
+ },
+ "jump": {
+  "duration": 0.8333,
+  "loop": false,
+  "contact": null
+ },
+ "taunt": {
+  "duration": 1.1333,
+  "loop": false,
+  "contact": null
+ },
+ "defeat": {
+  "duration": 1.6667,
+  "loop": false,
+  "contact": null
+ },
+ "victory_flex": {
+  "duration": 1.6,
+  "loop": true,
+  "contact": null
+ },
+ "victory_floss": {
+  "duration": 1.0667,
+  "loop": true,
+  "contact": null
+ },
+ "victory_signal": {
+  "duration": 2.4,
+  "loop": true,
+  "contact": null
+ },
+ "skill_wifi_punch": {
+  "duration": 1.4667,
+  "loop": false,
+  "contact": 0.7333
+ },
+ "skill_shield": {
+  "duration": 1.2667,
+  "loop": false,
+  "contact": 0.4
+ },
+ "skill_bsod": {
+  "duration": 1.7333,
+  "loop": false,
+  "contact": 1.0333
+ },
+ "skill_dragon": {
+  "duration": 2.0,
+  "loop": false,
+  "contact": 1.2667
+ },
+ "skill_apocalypse": {
+  "duration": 2.1333,
+  "loop": false,
+  "contact": 1.2
+ },
+ "skill_godmode": {
+  "duration": 2.1333,
+  "loop": false,
+  "contact": 0.7333
+ }
+}
